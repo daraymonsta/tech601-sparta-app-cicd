@@ -1,1 +1,1 @@
-# App folder stores Sparta app
+# App folder stores Sparta app for CICD pipeline
